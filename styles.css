@@ -1,0 +1,116 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #1f2a37;
+}
+
+header {
+  background: #0f172a;
+  color: #fff;
+  padding: 16px 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+header p {
+  margin: 8px 0 0;
+  opacity: 0.88;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 16px;
+  padding: 16px;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  padding: 14px;
+}
+
+.controls .row {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+input[type="number"] {
+  width: 84px;
+  padding: 5px;
+}
+
+button {
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.lens-card {
+  border: 1px solid #dbe2ef;
+  border-left-width: 6px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.lens-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 58px 1fr 70px;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.field input[type="range"] {
+  width: 100%;
+}
+
+.canvas-panel canvas {
+  width: 100%;
+  max-width: 980px;
+  border: 1px solid #d4ddeb;
+  border-radius: 10px;
+  background: #fbfdff;
+}
+
+.stats {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 3px 8px;
+  margin-right: 5px;
+  color: #fff;
+  font-size: 0.8rem;
+}

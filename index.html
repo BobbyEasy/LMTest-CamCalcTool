@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>相机 HFOV 可视化测算工具</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>相机 HFOV 俯视图测算工具</h1>
+      <p>支持多镜头横向排布、HFOV 可视化、重叠角度与重叠可视距离统计。</p>
+    </header>
+
+    <main>
+      <section class="panel controls">
+        <h2>全局设置</h2>
+        <div class="row">
+          <label for="lensCount">镜头数量</label>
+          <input id="lensCount" type="number" min="1" max="12" step="1" value="3" />
+          <button id="applyLensCount">应用</button>
+          <button id="resetExample">恢复 3 镜头示例</button>
+        </div>
+
+        <div class="row">
+          <label for="globalRange">默认可视距离（m）</label>
+          <input id="globalRange" type="number" min="1" max="500" step="1" value="60" />
+          <label for="globalSpacing">默认镜头间距（m）</label>
+          <input id="globalSpacing" type="number" min="0" max="20" step="0.1" value="1.2" />
+        </div>
+
+        <h2>镜头列表（支持拖动 + 精确输入）</h2>
+        <div id="lensList"></div>
+      </section>
+
+      <section class="panel canvas-panel">
+        <h2>俯视图 (XY)</h2>
+        <canvas id="topView" width="980" height="620"></canvas>
+        <div id="stats" class="stats"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
